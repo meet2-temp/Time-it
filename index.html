@@ -7,21 +7,45 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>Time it</h1>
-    </header>
-    <main>
-        <div id="clock-container">
-            <h2 id="clock"></h2>
-        </div>
-        <div id="timer-container">
-            <h2>Timer</h2>
-            <div id="timer">00:00:00</div>
-            <button id="start-timer">Start</button>
-            <button id="stop-timer">Stop</button>
-            <button id="reset-timer">Reset</button>
-        </div>
-    </main>
+    <div class="container">
+        <header>
+            <h1>Time it</h1>
+            <div id="theme-switcher">🌙</div>
+        </header>
+        <main>
+            <div class="feature-box">
+                <h2>Clock</h2>
+                <div id="clock" class="time-display"></div>
+            </div>
+            <div class="feature-box">
+                <h2>Timer</h2>
+                <div id="timer" class="time-display">00:00:00</div>
+                <div class="buttons">
+                    <button id="start-timer">Start</button>
+                    <button id="stop-timer">Stop</button>
+                    <button id="reset-timer">Reset</button>
+                </div>
+            </div>
+            <div class="feature-box">
+                <h2>Stopwatch</h2>
+                <div id="stopwatch" class="time-display">00:00:00</div>
+                <div class="buttons">
+                    <button id="start-stopwatch">Start</button>
+                    <button id="stop-stopwatch">Stop</button>
+                    <button id="reset-stopwatch">Reset</button>
+                    <button id="lap-stopwatch">Lap</button>
+                </div>
+                <ul id="lap-times"></ul>
+            </div>
+            <div class="feature-box">
+                <h2>Alarm</h2>
+                <input type="time" id="alarm-time">
+                <div class="buttons">
+                    <button id="set-alarm">Set Alarm</button>
+                </div>
+            </div>
+        </main>
+    </div>
     <script src="script.js"></script>
 </body>
 </html>
